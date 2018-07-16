@@ -1,4 +1,4 @@
- 在 iStation Portal 上，获取常见问题ID。
+ 在 iStation Portal 上，获取热点引导问题ID。
 
 * 登录iStation Portal   
 ![IStation_iOS_SDK](https://raw.githubusercontent.com/sykesiStation/Resource/master/image/wsk0.png)
@@ -8,11 +8,11 @@
 ![IStation_iOS_SDK](https://raw.githubusercontent.com/sykesiStation/Resource/master/image/faq1.png)
  
  
-* 选择需要显示的常见问题ID，如果没有常见问题，请在该页面点击 "+" 进行添加即可
+* 选择需要显示的热点引导问题ID，如果没有热点引导问题，请在该页面点击 "+" 进行添加即可
 ![IStation_iOS_SDK](https://raw.githubusercontent.com/sykesiStation/Resource/master/image/faq2.png)
  
  
-* 手机端集成常见问题后的效果图
+* 手机端集成常见热点引导问题后的效果图
 ![IStation_iOS_SDK](https://raw.githubusercontent.com/sykesiStation/Resource/master/image/faq3.png)
  
  
