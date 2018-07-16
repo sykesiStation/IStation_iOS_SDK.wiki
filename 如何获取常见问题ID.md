@@ -3,14 +3,13 @@
 * 登录iStation Portal   
 ![IStation_iOS_SDK](https://raw.githubusercontent.com/sykesiStation/Resource/master/image/wsk0.png)
 
-* 如果还没有添加手机端渠道，需要添加该类型渠道,在左边菜单选择 配置 -> 渠道管理 -> 添加消息渠道 进入添加渠道页面
-> 如果已经添加手机渠道，则忽略创建渠道的步骤，直接进入添加App的操作   
-
+* 选择手机渠道的高级设置，如果还没有添加手机端渠道，则需要添加手机端类型渠道, 参照 [添加App渠道]
+(https://github.com/sykesiStation/IStation_iOS_SDK/wiki/%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98 "target=_blank")
 ![IStation_iOS_SDK](https://raw.githubusercontent.com/sykesiStation/Resource/master/image/faq1.png)
 
-* 选择手机渠道  
+* 选择需要显示的常见问题ID
 ![IStation_iOS_SDK](https://raw.githubusercontent.com/sykesiStation/Resource/master/image/faq2.png)
 
-* 填写渠道名称，以及其他配置信息，完成添加手机渠道操作  
+* 手机端集成常见问题后的效果图
 ![IStation_iOS_SDK](https://raw.githubusercontent.com/sykesiStation/Resource/master/image/faq3.png)
 
